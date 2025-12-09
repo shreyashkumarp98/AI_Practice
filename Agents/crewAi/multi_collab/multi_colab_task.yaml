@@ -1,0 +1,5 @@
+support_task:
+  description: >
+    Handle the following support request from a user: {customer_inquiry}
+  expected_output: >
+    An email response to the users support request.

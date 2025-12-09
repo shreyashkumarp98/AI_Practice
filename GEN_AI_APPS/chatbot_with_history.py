@@ -8,7 +8,7 @@ from langchain_community.chat_message_histories import StreamlitChatMessageHisto
 from langchain_core.runnables.history import RunnableWithMessageHistory
 
 #OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-OPENAI_API_KEY ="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"
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
 
 llm = ChatOpenAI(model="gpt-4o", api_key=OPENAI_API_KEY)
