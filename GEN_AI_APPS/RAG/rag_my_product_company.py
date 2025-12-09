@@ -8,7 +8,6 @@ from langchain_classic.chains import create_retrieval_chain
 from langchain_classic.chains.combine_documents import create_stuff_documents_chain
 
 # OPENAI_API_KEY=os.getenv("OPENAI_API_KEY")
-OPENAI_API_KEY =  os.getenv("OPENAI_API_KEY")
 
 
 embeddings=OpenAIEmbeddings(api_key=OPENAI_API_KEY)

@@ -4,7 +4,7 @@ from langchain_openai import ChatOpenAI
 
 from langchain_community.chat_models import ChatOllama
 
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
 llm=ChatOpenAI(model="gpt-4o", api_key=OPENAI_API_KEY)
 
 prompt_template = PromptTemplate(

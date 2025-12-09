@@ -2,7 +2,6 @@ from langchain_openai import ChatOpenAI
 import streamlit as st
 from langchain_core.prompts import PromptTemplate
 
-OPENAI_API_KEY =  os.getenv("OPENAI_API_KEY")
 
 llm = ChatOpenAI(api_key = OPENAI_API_KEY, model = "gpt-4o")
 
